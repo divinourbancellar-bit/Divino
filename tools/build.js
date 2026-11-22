@@ -125,7 +125,7 @@ function menu(t, lang) {
   const L = (h) => localise(h, lang);
   return {
     tastings: [[L('tastings.html'), t.atDivino], [L('wine-tasting-cefalu.html'), t.tastingCefalu], [L('private-group-wine-tasting.html'), t.tastingPrivate], [L('tasting-villa.html'), t.atVilla]],
-    classes: [[L('wine-classes.html'), t.wineClasses, true], [L('cooking-classes.html'), t.cooking, true]],
+    classes: [[L('wine-classes.html'), t.wineClasses, false], [L('cooking-classes.html'), t.cooking, true]],
     products: [[L('products.html#countryside'), t.oil], [L('products.html#manna'), t.manna], [L('delivery.html'), t.delivered], [L('products.html#gift-cards'), t.gift]],
     countryside: [[L('countryside.html'), t.ourLand], [L('countryside.html#donna-maria'), t.donnaMaria]],
   };
