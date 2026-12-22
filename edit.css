@@ -1,0 +1,24 @@
+/* Divino Edit (preview). Loaded after site.css. */
+.pvw{background:#F3E9C9;color:var(--green);text-align:center;font:500 13px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;border-bottom:1px solid var(--line)}
+.sbook{display:none!important}
+.shop-intro{padding-bottom:36px}
+
+.shop-intro .actions{justify-content:center;margin-top:28px}
+.esec{padding:56px 0;scroll-margin-top:16px}
+.esec h2{text-align:center}
+.esub{text-align:center;font:italic 400 21px var(--display);color:var(--green);margin-top:4px}
+.esec .egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:24px}
+.eprod{margin-top:46px}
+.eprod header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.eprod h3{font:500 clamp(26px,3vw,34px)/1.15 var(--display);color:var(--wine)}
+.eprod header p{font:italic 400 19px var(--display);color:var(--green)}
+.ecard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:3px solid var(--sage)}
+.eph{aspect-ratio:4/5;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.eph img{width:100%;height:100%;object-fit:contain}
+.eph svg{height:62%;width:auto;opacity:.8}
+.eph span{text-align:center;padding:0 8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.eb{display:flex;flex-direction:column;flex:1;align-items:center;text-align:center;padding:14px 14px 18px;border-top:1px solid var(--line)}
+.eb h4{font:500 22px/1.2 var(--display);overflow-wrap:anywhere}
+.ety{font-size:14px;color:var(--muted);margin-top:6px;flex:1}
+.epr{font:500 28px var(--display);color:var(--wine);margin:8px 0 12px}
+@media (max-width:600px){.esec .egrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.eb{padding:10px 8px 14px}.eb h4{font-size:18px}.eb .btn{padding:10px 6px;font-size:11px;letter-spacing:.08em;width:100%}}

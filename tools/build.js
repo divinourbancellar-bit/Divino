@@ -159,6 +159,8 @@ function header(page) {
   const home = page.lang === 'it' ? localise('index.html', 'it') : './';
   const homeHref = home === 'index.html' ? './' : home;
   const grp = (key, label) => `<div class="grp"><p>${label}</p>${m[key].map(([h, l, soon]) => `<a class="s" href="${h}"${cur(h)}>${l}${soon ? `<span class="soon-dot">${t.soon}</span>` : ''}</a>`).join('')}</div>`;
+  // Divino Edit is hidden until launch: only its own preview pages link to it.
+  const editLink = sec === 'edit' ? `<a href="${page.file}" aria-current="page">Divino Edit</a>` : '';
   return `
 <a class="skip" href="#main">${t.skip}</a>
 <a class="strip" href="${localise('delivery.html', page.lang)}">${t.strip}</a>
@@ -166,7 +168,7 @@ function header(page) {
  <div class="hdr">
   ${langSwitch(page, 'lang')}
   <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/></svg><span>${t.menu}</span><b class="sr-only">${t.openMenu}</b></button>
-  <nav class="nav l" aria-label="Main, left">${dd('tastings', t.tastings)}${dd('classes', t.classes)}${link('events', 'events.html', t.events)}</nav>
+  <nav class="nav l" aria-label="Main, left">${dd('tastings', t.tastings)}${dd('classes', t.classes)}${link('events', 'events.html', t.events)}${editLink}</nav>
   <a class="logo" href="${homeHref}" aria-label="Divino Urban Cellar, ${t.home}">${logo(46)}</a>
   <nav class="nav r" aria-label="Main, right">${dd('products', t.products)}${dd('countryside', t.countryside)}${link('magazine', 'magazine.html', t.magazine)}${link('about', 'about.html', t.about)}</nav>
   <a class="btn sm mbook" href="${localise('tastings.html', page.lang)}#book" data-book>${t.book}</a>
@@ -179,7 +181,7 @@ function header(page) {
   ${grp('tastings', t.tastings)}${grp('classes', t.classes)}
   <div class="grp">${link('events', 'events.html', t.events)}</div>
   ${grp('products', t.products)}${grp('countryside', t.countryside)}
-  <div class="grp">${link('magazine', 'magazine.html', t.magazine)}${link('about', 'about.html', t.about)}</div>
+  <div class="grp">${link('magazine', 'magazine.html', t.magazine)}${link('about', 'about.html', t.about)}${editLink}</div>
   <a class="btn" href="${localise('tastings.html', page.lang)}#book" data-book>${t.book}</a>
   ${langSwitch(page, 'dl')}
  </nav>
