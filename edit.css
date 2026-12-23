@@ -8,6 +8,9 @@
 .esec h2{text-align:center}
 .esub{text-align:center;font:italic 400 21px var(--display);color:var(--green);margin-top:4px}
 .esec .egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:24px}
+/* tins start on their own row, after the three glass bottles */
+#olio .egrid .ecard:nth-child(4){grid-column-start:1}
+@media (min-width:601px){#olio .egrid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px;margin-inline:auto}}
 .eprod{margin-top:46px}
 .eprod header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-bottom:1px solid var(--line);padding-bottom:10px}
 .eprod h3{font:500 clamp(26px,3vw,34px)/1.15 var(--display);color:var(--wine)}

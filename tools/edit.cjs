@@ -66,7 +66,7 @@ var WINES=[
 
 const OILS = [
   ['glass', '100 ml', 5, 'olivum-mariae-glass-100'], ['glass', '250 ml', 10, 'olivum-mariae-glass-250'], ['glass', '500 ml', 15, 'olivum-mariae-glass-500'],
-  ['tin', '250 ml', 7, 'olivum-mariae-tin-250'], ['tin', '500 ml', 10, 'olivum-mariae-tin-500'], ['tin', '1 L', 15, 'olivum-mariae-tins']
+  ['tin', '1 L', 15, 'olivum-mariae-tin-1l'], ['tin', '500 ml', 10, 'olivum-mariae-tin-500'], ['tin', '250 ml', 7, 'olivum-mariae-tin-250']
 ];
 const L = {
   en: { glass: 'Extra virgin olive oil · glass bottle', tin: 'Extra virgin olive oil · tin', red: 'Red wine', white: 'White wine', rose: 'Rosé wine', orange: 'Orange wine', sparkling: 'Sparkling wine',
