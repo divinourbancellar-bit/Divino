@@ -20,7 +20,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const WA = 'https://wa.me/393312530729';
 const REVIEWS_URL = 'https://search.google.com/local/reviews?placeid=ChIJbfUTBsQ7FxMRd-LJ0zExPYU';
-const IG_URL = 'https://www.instagram.com/divino_cantinaurbana/';
+const IG_URL = 'https://www.instagram.com/divinourbancellar/';
 const EMAIL = 'divino.urbancellar@gmail.com';
 /* Bókun runs the tasting bookings and takes payment (Stripe); this is the
    wine tasting experience on Divino's booking channel. */
@@ -197,7 +197,7 @@ function footer(page) {
   <div class="fgrid">
    <div>${logo(34)}<p>${t.tagline}</p></div>
    <div><h4>${t.findUs}</h4><p>${t.address}</p><p>${t.hours}</p><a class="ul" href="${MAPS_URL}" target="_blank" rel="noopener">${t.directions}</a></div>
-   <div id="contact"><h4>${t.contact}</h4><a href="${WA}" target="_blank" rel="noopener">${t.phone}</a><a href="${IG_URL}" target="_blank" rel="noopener">Instagram @divino_cantinaurbana</a><a href="https://www.facebook.com/divinourbancellar" target="_blank" rel="noopener">Facebook Divino Cantina Urbana</a><a href="https://www.youtube.com/@DivinoUrbanCellar" target="_blank" rel="noopener">YouTube @DivinoUrbanCellar</a><a href="mailto:${EMAIL}">${EMAIL}</a><a href="${REVIEWS_URL}" target="_blank" rel="noopener">${t.reviewsLink}</a></div>
+   <div id="contact"><h4>${t.contact}</h4><a href="${WA}" target="_blank" rel="noopener">${t.phone}</a><a href="${IG_URL}" target="_blank" rel="noopener">Instagram @divinourbancellar</a><a href="https://www.facebook.com/divinourbancellar" target="_blank" rel="noopener">Facebook Divino Urban Cellar</a><a href="https://www.youtube.com/@DivinoUrbanCellar" target="_blank" rel="noopener">YouTube @DivinoUrbanCellar</a><a href="mailto:${EMAIL}">${EMAIL}</a><a href="${REVIEWS_URL}" target="_blank" rel="noopener">${t.reviewsLink}</a></div>
    <div><h4>${t.explore}</h4><a href="${L('tastings.html')}">${t.tastings}</a><a href="${L('wine-classes.html')}">${t.classes}</a><a href="${L('events.html')}">${t.events}</a><a href="${L('products.html')}">${t.products}</a><a href="${L('countryside.html')}">${t.countryside}</a><a href="${L('magazine.html')}">${t.magazine}</a><a href="${L('delivery.html')}">${t.delivery}</a><a href="${L('products.html#gift-cards')}">${t.gift}</a></div>
   </div>
   <div class="legal"><span>${t.piva}</span><span><a href="${L('privacy.html')}">${t.privacy}</a> · <button type="button" data-cookie-settings>${t.cookieSettings}</button> · ${langSwitch(page, 'll').replace(/^<div class="ll"[^>]*>|<\/div>$/g, '')}</span></div>
@@ -253,7 +253,7 @@ function instagram(page) {
   return `
 <section class="cream bt"><div class="wrap blk">
  <p class="caps kick">${t.igKick}</p><h2>${t.igTitle}</h2>
- <p class="handle"><a href="${IG_URL}" target="_blank" rel="noopener">@divino_cantinaurbana</a></p>
+ <p class="handle"><a href="${IG_URL}" target="_blank" rel="noopener">@divinourbancellar</a></p>
  <div class="igs">${IG_PHOTOS.map(([f, alt]) => `<a class="ig" href="${IG_URL}" target="_blank" rel="noopener"><img src="photos/${f}.webp" alt="${alt}" width="300" height="240" loading="lazy" decoding="async"><span>${IG_ICON}</span></a>`).join('')}</div>
  <div class="c"><a class="btn" href="${IG_URL}" target="_blank" rel="noopener">${t.igFollow}</a></div>
 </div></section>
